@@ -139,12 +139,36 @@ nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline;text-underl
           <li>Added a SAFE / UNSAFE / CHECK compliance layer, error analysis and a Gradio demo</li>
         </ul>
         <p class="code"><a href="https://github.com/rehmak/SafeSite-AI">View the code on GitHub →</a></p>
-        <div class="tags"><span>YOLO11</span><span>Computer vision</span><span>Python</span><span>Gradio</span></div>
+        <div class="tags"><span>YOLO11</span><span>Computer vision</span><span>Python</span><span>Gradio</span><span>Flask &amp; REST APIs</span><span>Docker</span><span>pytest</span></div>
       </article>
     </div>
     <div class="more">
       <h3>More projects</h3>
       <p class="lede">Tap a project to see how it works and its real results.</p>
+
+      <details class="pj">
+        <summary><span><b>Handwritten digit recognizer</b><small>scikit-learn · JavaScript · live demo</small></span><em>98.7% accuracy, runs in the browser</em></summary>
+        <div class="pjb">
+          <p>Draw a number and a neural network recognises it instantly. The model is trained in Python on the UCI handwritten digits dataset, exported to JSON and run by plain JavaScript, so no server is needed.</p>
+          <ul>
+            <li>98.7% accuracy on 450 unseen digits, against 96.2% for a logistic regression baseline</li>
+            <li>Training on shifted copies of each digit raised accuracy on off-centre handwriting from 13.1% to 69.6%</li>
+          </ul>
+          <p class="code"><a href="https://rehmak.github.io/digit-recognizer/">Try the live demo →</a> &nbsp; <a href="https://github.com/rehmak/digit-recognizer">View the code →</a></p>
+        </div>
+      </details>
+
+      <details class="pj">
+        <summary><span><b>Breast cancer prediction API</b><small>Flask · scikit-learn · Docker · CI</small></span><em>97.6% recall, 16 automated tests</em></summary>
+        <div class="pjb">
+          <p>A machine learning model served as a production-style REST API, with input validation, explainable predictions, batch requests, Docker and tests that run automatically on every push.</p>
+          <ul>
+            <li>Chose the model by cross-validated recall, then lowered the decision threshold to 0.26 so fewer cancers are missed</li>
+            <li>On 114 unseen samples: 98.2% accuracy, 1 missed cancer out of 42 and 1 false alarm out of 72</li>
+          </ul>
+          <p class="code"><a href="https://github.com/rehmak/breast-cancer-prediction-api">View the code →</a></p>
+        </div>
+      </details>
 
       <details class="pj">
         <summary><span><b>Stock price prediction</b><small>Python · scikit-learn · Pandas</small></span><em>50.5% accuracy vs 42.2% baseline</em></summary>
@@ -263,7 +287,7 @@ Revenue from completed visits by specialty:
       <div class="item"><h3>Python and web work</h3><p>Python scripts, backend endpoints and front-end pages, built carefully and explained clearly.</p></div>
     </div>
     <div class="skills">
-      <div><h3>Skills</h3><div class="chips"><span>Python</span><span>YOLO</span><span>Computer vision</span><span>Machine learning</span><span>scikit-learn</span><span>Model integration</span><span>Gradio</span><span>Pandas</span><span>Google Colab</span><span>React.js</span><span>HTML, CSS, JavaScript</span><span>SQL &amp; MySQL</span><span>Java &amp; JDBC</span><span>BeautifulSoup</span><span>Git &amp; GitHub</span></div></div>
+      <div><h3>Skills</h3><div class="chips"><span>Python</span><span>YOLO</span><span>Computer vision</span><span>Machine learning</span><span>scikit-learn</span><span>Model integration</span><span>Gradio</span><span>Flask &amp; REST APIs</span><span>Docker</span><span>pytest</span><span>Pandas</span><span>Google Colab</span><span>React.js</span><span>HTML, CSS, JavaScript</span><span>SQL &amp; MySQL</span><span>Java &amp; JDBC</span><span>BeautifulSoup</span><span>Git &amp; GitHub</span></div></div>
       <div><h3>Education and more</h3><ul><li>BS Software Engineering, FAST-NUCES Karachi, final year</li><li>Aspire Leaders Program participant</li><li>Community service: teaching at underprivileged schools, orphanage and elder-care visits, tree planting</li></ul></div>
     </div>
   </div>
