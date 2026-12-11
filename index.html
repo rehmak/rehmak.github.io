@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rehma Khurram portfolio</title>
+<meta name="claude:search" content="A personal portfolio website for an AI and machine learning integration developer. It shows projects in computer vision and assistive AI, work experience, skills, services offered and contact links. Styled like a lab poster with a deep blue band, an illustrated object-detection frame and magenta highlights. Also known as a developer portfolio, CV site or freelancer profile page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday-professional: a freelancer page clients scan in seconds
+   IDEA a lab poster for applied AI: a detection frame, labelled like model output
+   PICTURE an illustrated camera frame with a worker and labelled bounding boxes, beside pictogram tiles
+   COLOUR oxford blue band, white panels, magenta for what matters; night navy
+   TYPE Red Hat Display 700/800 + Red Hat Text
+   LAYOUT nav, then title across the top with the frame beneath on laptop; stacks title, picture, buttons on phone */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#070f26);--ink:light-dark(#0b1630,#e8ecf6);--soft:light-dark(#4a5672,#a9b3cc);--band:#0b1f4b;--panel:light-dark(#f3f5fa,#0e1a3a);--line:light-dark(#dde2ee,#1d2b52);--mag:light-dark(#d4105a,#ff4f8e);--lime:#c8f25a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:8px}
+h3{font-size:21px}
+p{margin:0}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.lede{color:var(--soft);max-width:62ch;font-size:17px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--band);color:#fff;border-bottom:1px solid #ffffff1a}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:12px max(5vw,16px)}
+nav b{font-family:"Red Hat Display";font-size:18px;margin-right:auto}
+nav a{text-decoration:none;font-weight:500;color:#dfe6ff;padding:6px 0}
+nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline;text-underline-offset:5px}
+</style>
+<nav><div class="wrap"><b>Rehma Khurram</b><a href="#work">Work</a><a href="#experience">Experience</a><a href="#services">Services</a><a href="#contact">Contact</a></div></nav>
+
+<style>
+.hero{background:var(--band);color:#fff;padding-bottom:0}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px 48px;align-items:end}
+.hero h1{font-size:clamp(36px,5.2vw,58px);font-weight:800}
+.hero h1 span{display:block;font-weight:500;font-size:.5em;color:#c9d4f5;margin-top:12px;letter-spacing:-.01em}
+.hero p{color:#d5ddf6;font-size:17px;max-width:52ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid transparent}
+.btn.main{background:var(--mag);color:#fff}
+.btn.ghost{border-color:#ffffff55;color:#fff}
+.btn:hover{filter:brightness(1.1)}
+.btn:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+.frame{margin-top:36px;border-radius:18px 18px 0 0;overflow:hidden;background:#13295f;border:1px solid #ffffff22;border-bottom:0}
+.frame .fig{position:relative;height:clamp(260px,34vw,400px)}
+.frame svg{position:absolute;inset:0;width:100%;height:100%}
+.cap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;padding:10px 18px;font-size:13px;color:#b7c3e8;background:#0e2152}
+@media(max-width:760px){.hero .top{grid-template-columns:1fr}}
+</style>
+<header class="band hero">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>I put AI models to work inside real apps<span>AI/ML integration developer · Python · web</span></h1>
+      </div>
+      <div>
+        <p>Final-year Software Engineering student at FAST-NUCES Karachi. I train computer vision models and connect them to the web interfaces and backends people actually use.</p>
+        <div class="cta"><a class="btn main" href="#work">See my work</a><a class="btn ghost" href="#contact">Hire me</a></div>
+      </div>
+    </div>
+    <div class="frame">
+      <div class="fig"><svg id="scene" role="img" aria-label="Illustration of a camera frame on a construction site, with detection boxes around a worker's helmet and vest, and a row of pictogram tiles"></svg></div>
+      <div class="cap"><span>Illustration: what my two main projects do, object detection and text-to-pictogram</span><span>Python · YOLO · web front ends · APIs</span></div>
+    </div>
+  </div>
+</header>
+
+<style>
+.work{background:var(--bg)}
+.proj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:32px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:14px}
+.card .kind{font-size:14px;font-weight:600;color:var(--mag)}
+.card ul{margin:0;padding-left:20px;color:var(--soft)}
+.card li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px}
+.tags span{font-size:13px;font-weight:600;padding:4px 12px;border-radius:999px;background:color-mix(in srgb,var(--mag) 12%,transparent);color:var(--ink)}
+.mini{height:110px;border-radius:12px;overflow:hidden;background:var(--band)}
+.mini svg{width:100%;height:100%;display:block}
+.more{margin-top:36px}
+.more .lede{margin:6px 0 16px}
+.pj{border:1px solid var(--line);border-radius:14px;margin-bottom:12px;background:var(--panel)}
+.pj summary{list-style:none;cursor:pointer;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 16px;padding:16px 20px;min-height:44px}
+.pj summary::-webkit-details-marker{display:none}
+.pj summary span{display:flex;flex-direction:column}
+.pj summary b{font-family:"Red Hat Display";font-size:18px}
+.pj summary small{font-size:13px;color:var(--soft)}
+.pj summary em{font-style:normal;font-weight:600;font-size:14px;color:var(--mag)}
+.pj summary em::after{content:" +";}
+.pj[open] summary em::after{content:" −"}
+.pj summary:focus-visible{outline:3px solid var(--mag);outline-offset:2px;border-radius:14px}
+.pjb{padding:0 20px 20px;display:grid;gap:14px}
+.pjb p{color:var(--soft);max-width:72ch}
+.pjb ul{margin:0;padding-left:20px}
+.pjb li{margin:4px 0}
+.pjb figure{margin:0;background:#fff;border-radius:10px;padding:8px;border:1px solid var(--line)}
+.pjb img{display:block;width:100%;height:auto;max-width:100%}
+.code a{font-weight:600;color:var(--mag);text-decoration:none}.code a:hover{text-decoration:underline}
+.pjb pre{margin:0;background:#0b1f4b;color:#e6ecff;border-radius:10px;padding:14px 16px;font-size:13px;line-height:1.5;overflow-x:auto}
+@media(max-width:760px){.proj{grid-template-columns:1fr}}
+</style>
+<section class="band work" id="work">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <p class="lede">Two AI projects where the model is only half the job. The other half is making it useful to a person.</p>
+    <div class="proj">
+      <article class="card">
+        <div class="mini"><svg viewBox="0 0 400 110" preserveAspectRatio="xMidYMid slice" aria-hidden="true" id="mini1"></svg></div>
+        <div class="kind">Final-year project · team of 3</div>
+        <h3>PictoraAI: text and speech to pictograms</h3>
+        <p>A web platform that turns English text or speech into pictogram messages, so people with speech and language impairments can communicate visually.</p>
+        <ul>
+          <li>Built the web front-end skeleton</li>
+          <li>Integrated the team's trained translation model into the web app</li>
+          <li>Passed proposal defence and FYP-1 evaluation</li>
+        </ul>
+        <div class="tags"><span>Model integration</span><span>Front end</span><span>Assistive tech</span><span>Git</span></div>
+      </article>
+      <article class="card">
+        <div class="mini"><svg viewBox="0 0 400 110" preserveAspectRatio="xMidYMid slice" aria-hidden="true" id="mini2"></svg></div>
+        <div class="kind">Deep Learning &amp; Perception course</div>
+        <h3>SafeSite AI: safety gear detection</h3>
+        <p>A computer vision system that checks construction-site images for personal protective equipment such as helmets and vests, using YOLO object detection.</p>
+        <ul>
+          <li>Fine-tuned YOLO11n on a 12-class construction PPE dataset, including missing-gear classes like no helmet and no vest</li>
+          <li>Raised mAP@0.5 from 0.077 (baseline) to 0.794 after 60 epochs on a Colab T4 GPU</li>
+          <li>Added a SAFE / UNSAFE / CHECK compliance layer, error analysis and a Gradio demo</li>
+        </ul>
+        <p class="code"><a href="https://github.com/rehmak/SafeSite-AI">View the code on GitHub →</a></p>
+        <div class="tags"><span>YOLO11</span><span>Computer vision</span><span>Python</span><span>Gradio</span></div>
+      </article>
+    </div>
+    <div class="more">
+      <h3>More projects</h3>
+      <p class="lede">Tap a project to see how it works and its real results.</p>
+
+      <details class="pj">
+        <summary><span><b>Stock price prediction</b><small>Python · scikit-learn · Pandas</small></span><em>50.5% accuracy vs 42.2% baseline</em></summary>
+        <div class="pjb">
+          <p>Can classic machine learning predict whether Google's stock closes higher tomorrow? I compared KNN, a decision tree and logistic regression on 1,047 days of real Yahoo Finance prices (2004 to 2008). I engineered features like lagged returns, moving-average ratios and volatility, and split the data by time so the models never saw the future.</p>
+          <figure><img src="img/stock_accuracy.png" alt="Bar chart of model accuracy: baseline 42.2%, KNN 50.5%, decision tree 50.5%, logistic regression 50.0%" loading="lazy"></figure>
+          <ul>
+            <li>All three models beat the naive baseline by about 8 points, but stay near 50%, which is an honest result: daily price direction is close to random.</li>
+            <li>During the 2008 crash, holding only on predicted "up" days lost 21.1% with KNN, against 46.5% for simply buying and holding.</li>
+          </ul>
+          <figure><img src="img/stock_returns.png" alt="Line chart of cumulative returns in the test period for buy and hold and each model's strategy" loading="lazy"></figure>
+        <p class="code"><a href="https://github.com/rehmak/stock-price-prediction">View the code on GitHub →</a></p>
+        </div>
+      </details>
+
+      <details class="pj">
+        <summary><span><b>Web data collection and analysis</b><small>Python · BeautifulSoup · Pandas</small></span><em>3,837 records scraped and cleaned</em></summary>
+        <div class="pjb">
+          <p>A scraping pipeline for a real public web page, the TeX Live documentation catalogue. It fetches the page, parses every entry with BeautifulSoup, cleans the text, runs data-quality checks and exports a tidy CSV with an analysis.</p>
+          <ul>
+            <li>3,837 packages with 0 duplicates. 76 entries (2.0%) had no description, and they were exactly the 76 with no CTAN link, which traced the gap back to internal packages.</li>
+            <li>99.5% of packages ship PDF documentation, and docs exist in French, German, Chinese and Japanese.</li>
+          </ul>
+          <figure><img src="img/scrape_categories.png" alt="Bar chart of packages by category, led by LaTeX with 2,767" loading="lazy"></figure>
+        <p class="code"><a href="https://github.com/rehmak/web-data-collection">View the code on GitHub →</a></p>
+        </div>
+      </details>
+
+      <details class="pj">
+        <summary><span><b>Hospital management system</b><small>Java · JDBC · MySQL</small></span><em>Bookings with no double-booking</em></summary>
+        <div class="pjb">
+          <p>Manages patients, doctors and appointments. Business rules live in a service layer, separate from storage, so the same rules work with a MySQL database (through JDBC prepared statements) or in memory for testing.</p>
+          <ul>
+            <li>Validates patients (age range, mobile format, no duplicate phone numbers)</li>
+            <li>Books 30-minute slots in clinic hours and blocks double-booking a doctor</li>
+            <li>Cancels, completes and rebooks freed slots, with doctor schedules and revenue by specialty</li>
+          </ul>
+<pre>Double-book Dr. Ayesha at 10:00 -> rejected: That doctor is already booked
+Book at 20:00 -> rejected: Clinic hours are 09:00 to 17:00
+
+Revenue from completed visits by specialty:
+  Cardiology        PKR 6,000
+  General Medicine  PKR 1,500</pre>
+        <p class="code"><a href="https://github.com/rehmak/hospital-management-system">View the code on GitHub →</a></p>
+        </div>
+      </details>
+
+      <details class="pj">
+        <summary><span><b>Airline management system</b><small>Java · JDBC · MySQL</small></span><em>Seat maps, PNRs and refunds</em></summary>
+        <div class="pjb">
+          <p>Handles flights, passengers and seat bookings, with route search, a live seat map, unique PNR booking references, a time-based refund policy and per-flight load and revenue reports.</p>
+<pre>Seat map for PK301:
+      A B   C D
+   1  X X   . .
+   2  . .   . .
+   3  . .   X .
+
+6ZYUM8 cancelled 5 days early    -> refund PKR 16,650 of 18,500
+7DWD3Z cancelled ~26 hours early -> refund PKR 8,000 of 16,000</pre>
+          <ul>
+            <li>Rejects taken or non-existent seats, double seats for one passenger and late bookings</li>
+            <li>Refunds 90%, 50% or 0% depending on how close to departure you cancel</li>
+          </ul>
+        <p class="code"><a href="https://github.com/rehmak/airline-management-system">View the code on GitHub →</a></p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<style>
+.exp{background:var(--panel)}
+.tl{margin-top:30px;display:grid;gap:0}
+.row{display:grid;grid-template-columns:170px minmax(0,1fr);gap:8px 28px;padding:22px 0;border-top:1px solid var(--line)}
+.row:last-child{border-bottom:1px solid var(--line)}
+.when{font-weight:600;color:var(--mag);white-space:nowrap;font-size:15px}
+.row h3{font-size:19px}
+.row .at{color:var(--soft);margin-top:4px}
+.row ul{margin:10px 0 0;padding-left:20px}
+.row li{margin:4px 0}
+@media(max-width:600px){.row{grid-template-columns:1fr}}
+</style>
+<section class="band exp" id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <p class="lede">Three internships across backend, front end and Python, including a US-based AI company.</p>
+    <div class="tl">
+      <div class="row"><div class="when">Jul – Sep 2026</div><div><h3>Backend Engineering Intern</h3><p class="at">FlyRank AI · Chicago, USA</p><ul><li>Validated APIs and AI-driven workflows in the company's Python backend</li><li>Analysed output data with Python and Pandas for quality and consistency, and reported findings to developers</li><li>Reproduced and diagnosed unexpected results to speed up fixes before release</li></ul></div></div>
+      <div class="row"><div class="when">Apr – Jul 2026</div><div><h3>Front-End Developer</h3><p class="at">Al Fakhar Consultants · Karachi</p><ul><li>Built and tested responsive client-facing pages with React.js, HTML, CSS and JavaScript</li><li>Reviewed forms, navigation and mobile layouts from the customer's view and fixed usability issues</li><li>Worked with backend services so data reached users correctly</li></ul></div></div>
+      <div class="row"><div class="when">Sep – Oct 2024</div><div><h3>Python Development Intern</h3><p class="at">Digital Empowerment Network · Karachi</p><ul><li>Tested and debugged Python applications for AI-powered and data-processing workflows</li><li>Compared outputs with expected results to make data pipelines more reliable</li></ul></div></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.svc{background:var(--bg)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:30px}
+.svc .item{border-top:4px solid var(--band);padding-top:18px}
+:root[data-theme=dark] .svc .item{border-top-color:var(--mag)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .svc .item{border-top-color:var(--mag)}}
+.svc .item p{color:var(--soft);margin-top:8px}
+.skills{margin-top:40px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.skills h3{margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{padding:7px 14px;border:1px solid var(--line);border-radius:999px;font-weight:500;font-size:15px;background:var(--panel)}
+.skills ul{margin:0;padding-left:20px;color:var(--soft)}
+@media(max-width:760px){.grid3,.skills{grid-template-columns:1fr}}
+</style>
+<section class="band svc" id="services">
+  <div class="wrap">
+    <h2>How I can help you</h2>
+    <p class="lede">Small to medium jobs where an AI model needs to become a working feature.</p>
+    <div class="grid3">
+      <div class="item"><h3>Add AI to your app</h3><p>Connect a trained model to your website or backend so users can actually use it, with a clean interface around it.</p></div>
+      <div class="item"><h3>Custom object detection</h3><p>Train and test a YOLO model to find the objects you care about in images, from safety gear to products.</p></div>
+      <div class="item"><h3>Python and web work</h3><p>Python scripts, backend endpoints and front-end pages, built carefully and explained clearly.</p></div>
+    </div>
+    <div class="skills">
+      <div><h3>Skills</h3><div class="chips"><span>Python</span><span>YOLO</span><span>Computer vision</span><span>Machine learning</span><span>scikit-learn</span><span>Model integration</span><span>Gradio</span><span>Pandas</span><span>Google Colab</span><span>React.js</span><span>HTML, CSS, JavaScript</span><span>SQL &amp; MySQL</span><span>Java &amp; JDBC</span><span>BeautifulSoup</span><span>Git &amp; GitHub</span></div></div>
+      <div><h3>Education and more</h3><ul><li>BS Software Engineering, FAST-NUCES Karachi, final year</li><li>Aspire Leaders Program participant</li><li>Community service: teaching at underprivileged schools, orphanage and elder-care visits, tree planting</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--band);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center}
+.contact p{color:#d5ddf6}
+.links{display:grid;gap:12px}
+.links div{display:flex;justify-content:space-between;gap:16px;padding:14px 18px;border:1px solid #ffffff2e;border-radius:12px;background:#ffffff0d}
+.links b{font-weight:600}
+.links span{color:#c9d4f5;overflow-wrap:anywhere;text-align:right}
+.note{font-size:13px;color:#9fb0de;margin-top:10px}
+footer{background:#071535;color:#9fb0de;font-size:14px;padding:18px max(5vw,16px);text-align:center}
+@media(max-width:760px){.contact .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Have a model that needs a home?</h2>
+      <p>Tell me what you're building. I reply quickly and I'm happy to start with a small, clearly scoped task.</p>
+    </div>
+    <div>
+      <div class="links">
+        <div><b>Email</b><span>rehmakhurram2@gmail.com</span></div>
+        <div><b>LinkedIn</b><a href="https://linkedin.com/in/rehma-khurram-17975b31"><span>linkedin.com/in/rehma-khurram-17975b31</span></a></div>
+        <div><b>GitHub</b><a href="https://github.com/rehmak"><span>github.com/rehmak</span></a></div>
+        <div><b>SafeSite AI code</b><a href="https://github.com/rehmak/SafeSite-AI"><span>github.com/rehmak/SafeSite-AI</span></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+<footer>Rehma Khurram · Karachi, Pakistan · Available for remote work</footer>
+
+<script>
+{
+const scene=document.getElementById('scene');
+let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+const draw=()=>{
+  const W=scene.clientWidth,H=scene.clientHeight;if(!W||!H)return;
+  seed=7;
+  const narrow=W<620;
+  const camW=narrow?W:W*0.62;
+  const gy=H*0.78;
+  let s=`<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b3a86"/><stop offset="1" stop-color="#2c55b0"/></linearGradient><linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#11265a"/><stop offset="1" stop-color="#0b1f4b"/></linearGradient></defs>`;
+  s+=`<rect width="${camW}" height="${H}" fill="url(#sky)"/>`;
+  // crane
+  const cx=camW*0.16;
+  s+=`<rect x="${cx}" y="${H*0.12}" width="10" height="${gy-H*0.12}" fill="#3e67c4"/>`;
+  s+=`<rect x="${cx-camW*0.06}" y="${H*0.12}" width="${camW*0.55}" height="8" fill="#3e67c4"/>`;
+  s+=`<line x1="${cx+camW*0.36}" y1="${H*0.12+8}" x2="${cx+camW*0.36}" y2="${H*0.4}" stroke="#5b80d6" stroke-width="2"/>`;
+  s+=`<rect x="${cx+camW*0.36-14}" y="${H*0.4}" width="28" height="16" fill="#5b80d6"/>`;
+  // building frame
+  for(let i=0;i<4;i++){const bx=camW*0.62+i*camW*0.07;const bh=H*(0.32+rnd()*0.2);s+=`<rect x="${bx}" y="${gy-bh}" width="${camW*0.06}" height="${bh}" fill="#24479a" opacity=".9"/>`;}
+  s+=`<rect x="0" y="${gy}" width="${camW}" height="${H-gy}" fill="url(#gr)"/>`;
+  // worker
+  const u=Math.min(H/300,camW/360);
+  const wx=camW*0.42,wy=gy;
+  s+=`<g transform="translate(${wx},${wy}) scale(${u})">`
+   +`<ellipse cx="0" cy="2" rx="46" ry="7" fill="#000" opacity=".25"/>`
+   +`<rect x="-20" y="-70" width="16" height="70" rx="5" fill="#1c2c55"/><rect x="4" y="-70" width="16" height="70" rx="5" fill="#16234a"/>`
+   +`<rect x="-30" y="-150" width="60" height="86" rx="14" fill="#f28c28"/>`
+   +`<rect x="-30" y="-122" width="60" height="9" fill="#e9f0ff"/><rect x="-30" y="-98" width="60" height="9" fill="#e9f0ff"/>`
+   +`<rect x="-44" y="-146" width="14" height="62" rx="7" fill="#c26a1a"/><rect x="30" y="-146" width="14" height="62" rx="7" fill="#d97a22"/>`
+   +`<circle cx="0" cy="-172" r="21" fill="#a8704a"/>`
+   +`<path d="M-26 -178 Q0 -214 26 -178 Z" fill="#ffd43b"/><rect x="-30" y="-180" width="60" height="7" rx="3" fill="#f2c200"/>`
+   +`</g>`;
+  // boxes
+  const box=(x,y,w,h,label,col)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="none" stroke="${col}" stroke-width="3" rx="3"/><rect x="${x-1.5}" y="${y-24}" width="${label.length*8.4+16}" height="24" fill="${col}" rx="3"/><text x="${x+7}" y="${y-7}" font-family="Red Hat Text,sans-serif" font-size="14" font-weight="600" fill="#0b1f4b">${label}</text>`;
+  s+=box(wx-34*u,wy-218*u,68*u,48*u,'helmet','#c8f25a');
+  s+=box(wx-50*u,wy-156*u,100*u,98*u,'vest','#c8f25a');
+  s+=box(wx-52*u,wy-222*u,104*u,226*u,'person','#ff4f8e');
+  // viewfinder corners
+  const m=14,L=26;
+  [[m,m,1,1],[camW-m,m,-1,1],[m,H-m,1,-1],[camW-m,H-m,-1,-1]].forEach(([x,y,a,b])=>{s+=`<path d="M${x} ${y+b*L} V${y} H${x+a*L}" stroke="#fff" stroke-width="3" fill="none" opacity=".8"/>`});
+  s+=`<circle cx="${camW-40}" cy="34" r="6" fill="#ff4f8e"/><text x="${camW-80}" y="39" font-family="Red Hat Text,sans-serif" font-size="14" fill="#fff" text-anchor="end" paint-order="stroke" stroke="#1b3a86" stroke-width="4">live</text>`;
+  if(!narrow){
+    const px=camW,pw=W-camW;
+    s+=`<rect x="${px}" y="0" width="${pw}" height="${H}" fill="#0e2152"/>`;
+    s+=`<text x="${px+28}" y="44" font-family="Red Hat Display,sans-serif" font-weight="700" font-size="18" fill="#fff">"I want water"</text>`;
+    s+=`<path d="M${px+28} 62 h${pw-56}" stroke="#ffffff33" stroke-width="1.5" stroke-dasharray="4 5"/>`;
+    const n=3,gap=14,tw=Math.min((pw-56-gap*(n-1))/n,110),ty=84;
+    const icons=[
+      (x,y,w)=>`<circle cx="${x+w/2}" cy="${y+w*0.34}" r="${w*0.15}" fill="#0b1f4b"/><path d="M${x+w*0.26} ${y+w*0.86} Q${x+w/2} ${y+w*0.46} ${x+w*0.74} ${y+w*0.86}Z" fill="#0b1f4b"/>`,
+      (x,y,w)=>`<path d="M${x+w*0.28} ${y+w*0.5} q${w*0.22} -${w*0.16} ${w*0.44} 0" stroke="#0b1f4b" stroke-width="${w*0.07}" fill="none" stroke-linecap="round"/><circle cx="${x+w*0.4}" cy="${y+w*0.32}" r="${w*0.05}" fill="#0b1f4b"/><circle cx="${x+w*0.6}" cy="${y+w*0.32}" r="${w*0.05}" fill="#0b1f4b"/><path d="M${x+w*0.36} ${y+w*0.66} h${w*0.28}" stroke="#d4105a" stroke-width="${w*0.06}" stroke-linecap="round"/>`,
+      (x,y,w)=>`<path d="M${x+w*0.3} ${y+w*0.22} h${w*0.4} l-${w*0.05} ${w*0.6} h-${w*0.3}Z" fill="#9fd3ff" stroke="#0b1f4b" stroke-width="${w*0.04}"/><rect x="${x+w*0.32}" y="${y+w*0.48}" width="${w*0.36}" height="${w*0.3}" fill="#3e8ee0"/>`
+    ];
+    const words=['I','want','water'];
+    for(let i=0;i<n;i++){const x=px+28+i*(tw+gap);s+=`<rect x="${x}" y="${ty}" width="${tw}" height="${tw}" rx="12" fill="#fff"/>`+icons[i](x,ty,tw)+`<text x="${x+tw/2}" y="${ty+tw+24}" font-family="Red Hat Text,sans-serif" font-size="14" font-weight="600" fill="#c9d4f5" text-anchor="middle">${words[i]}</text>`;}
+    s+=`<text x="${px+28}" y="${H-28}" font-family="Red Hat Text,sans-serif" font-size="14" fill="#9fb0de">text → pictograms</text>`;
+  }
+  scene.innerHTML=s;
+};
+const ro=new ResizeObserver(draw);ro.observe(scene);draw();
+
+const m1=document.getElementById('mini1');
+let t='';const cols=['#ffd43b','#c8f25a','#9fd3ff','#ff8fb8','#ffffff'];
+for(let i=0;i<7;i++){const x=20+i*54;t+=`<rect x="${x}" y="27" width="44" height="44" rx="8" fill="${cols[i%5]}"/><circle cx="${x+22}" cy="${42}" r="7" fill="#0b1f4b"/><path d="M${x+11} 63 q11 -14 22 0" stroke="#0b1f4b" stroke-width="4" fill="none" stroke-linecap="round"/>`;}
+m1.innerHTML=t;
+const m2=document.getElementById('mini2');
+let v='<rect width="400" height="110" fill="#1b3a86"/><rect y="86" width="400" height="24" fill="#0b1f4b"/>';
+[60,170,280].forEach((x,i)=>{v+=`<rect x="${x-12}" y="40" width="24" height="44" rx="6" fill="#f28c28"/><circle cx="${x}" cy="30" r="9" fill="#a8704a"/><path d="M${x-12} 27 q12 -16 24 0z" fill="${i==1?'#a8704a':'#ffd43b'}"/><rect x="${x-20}" y="14" width="40" height="74" fill="none" stroke="${i==1?'#ff4f8e':'#c8f25a'}" stroke-width="2.5" rx="3"/>`;});
+v+=`<text x="174" y="104" font-family="Red Hat Text,sans-serif" font-size="12" fill="#ff8fb8">no helmet</text>`;
+m2.innerHTML=v;
+}
+</script>
+</body>
+</html>
